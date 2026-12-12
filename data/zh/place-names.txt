@@ -1,0 +1,344 @@
+# Place names spelled the same in English and Spanish. The Spanish catalog has no row for them.
+# A zh row for one of these originals is that place's own line. The loader ignores this file.
+Agrigento
+Aichi
+Akita
+Alabama
+Alaska
+Albania
+Alberta
+Alessandria
+An Giang
+Ancona
+Andhra Pradesh
+Andorra
+Angola
+Anhui
+Aomori
+Aosta
+Arezzo
+Argentina
+Arizona
+Arkansas
+Armenia
+Aruba
+Ascoli Piceno
+Assam
+Asti
+Australia
+Austria
+Aveiro
+Avellino
+Ba Ria - Vung Tau
+Bahamas
+Barbados
+Bari
+Barletta-Andria-Trani
+Beja
+Belluno
+Benevento
+Biella
+Bolivia
+Bolzano
+Braga
+Brescia
+Bulgaria
+Burkina Faso
+Burundi
+Busan
+Cagliari
+California
+Caltanissetta
+Campobasso
+Carbonia-Iglesias
+Caserta
+Castelo Branco
+Catania
+Catanzaro
+Chad
+Chandigarh
+Chiba
+Chieti
+Chile
+China
+Chongqing
+Colombia
+Colorado
+Como
+Connecticut
+Cosenza
+Costa Rica
+Cremona
+Cuba
+Dac Lak
+Daegu
+Daejeon
+Delaware
+Delhi
+Dominica
+Ecuador
+Ehime
+El Salvador
+Enna
+Eritrea
+Estonia
+Faro
+Fermo
+Ferrara
+Florida
+Foggia
+Forlì-Cesena
+Frosinone
+Fujian
+Fukui
+Fukuoka
+Fukushima
+Gambia
+Gangwon
+Gansu
+Ghana
+Gia Lai
+Gibraltar
+Gifu
+Goa
+Gorizia
+Grosseto
+Guam
+Guangxi
+Guarda
+Guatemala
+Guinea
+Guizhou
+Gunma
+Guyana
+Gwangju
+Gyeonggi
+Hainan
+Hebei
+Heilongjiang
+Henan
+Hiroshima
+Ho Chi Minh
+Honduras
+Hong Kong
+HongKong
+Hubei
+Hunan
+Ibaraki
+Idaho
+Illinois
+Imperia
+Incheon
+India
+Indiana
+Indonesia
+Iowa
+Isernia
+Ishikawa
+Israel
+Iwate
+Jamaica
+Jeju
+Jiangsu
+Jiangxi
+Jilin
+Kagawa
+Kagoshima
+Kanagawa
+Kansai
+Kansas
+Kentucky
+Kerala
+Kiribati
+Kochi
+Kon Tum
+Kumamoto
+Kuwait
+L'Aquila
+La Spezia
+Lao Cai
+Latina
+Lecce
+Lecco
+Liaoning
+Liberia
+Liechtenstein
+Lisboa
+Livorno
+Lodi
+Long An
+Lucca
+Macao
+Macerata
+Madagascar
+Madeira
+Madhya Pradesh
+Mahārāshtra
+Maine
+Malta
+Manipur
+Manitoba
+Maryland
+Massachusetts
+Matera
+Mauritania
+Mayotte
+Medio Campidano
+Meghālaya
+Mie
+Minnesota
+Miyagi
+Miyazaki
+Mizoram
+Mongolia
+Montana
+Montenegro
+Montserrat
+Mozambique
+Nagano
+Nagasaki
+Nam Dinh
+Namibia
+Nara
+Nauru
+Nebraska
+Nepal
+Nevada
+Nghe An
+Nigeria
+Niigata
+Ningxia
+Ninh Binh
+Ninh Thuan
+Niue
+Novara
+Nunavut
+Nuoro
+Nāgāland
+Odisha
+Ogliastra
+Ohio
+Oita
+Okayama
+Okinawa
+Oklahoma
+Olbia-Tempio
+Ontario
+Osaka
+Palermo
+Paraguay
+Parma
+Pavia
+Perugia
+Pescara
+Phu Tho
+Phu Yen
+Pisa
+Pordenone
+Portalegre
+Portugal
+Potenza
+Prato
+Puducherry
+Puerto Rico
+Qinghai
+Quang Binh
+Quang Nam
+Quang Ngai
+Quang Ninh
+Quang Tri
+Quebec
+Ragusa
+Ravenna
+Reggio Emilia
+Rhode Island
+Rieti
+Roma
+Rovigo
+Saga
+Saitama
+Salerno
+Samoa
+San Marino
+Saskatchewan
+Savona
+Sejong
+Senegal
+Serbia
+Seychelles
+Shaanxi
+Shandong
+Shanxi
+Shiga
+Shikoku
+Shimane
+Shizuoka
+Sichuan
+Siena
+Sikkim
+Siracusa
+Soc Trang
+Somalia
+Son La
+Sondrio
+Sri Lanka
+Tamil Nādu
+Tay Ninh
+Telangāna
+Tennessee
+Terni
+Texas
+Thai Binh
+Thai Nguyen
+Thanh Hoa
+Thua Thien Hue
+Tianjin
+Tochigi
+Togo
+Tohuku
+Tokelau
+Tokushima
+Tonga
+Tottori
+Toyama
+Tra Vinh
+Trapani
+Trento
+Treviso
+Trieste
+Tripura
+Tuvalu
+Tuyen Quang
+Uganda
+Ulsan
+Utah
+Uttar Pradesh
+Uttarākhand
+Vanuatu
+Varese
+Venezuela
+Verbano-Cusio-Ossola
+Vercelli
+Vermont
+Verona
+Viana do Castelo
+Vibo Valentia
+Vicenza
+Vila Real
+Vinh Long
+Vinh Phuc
+Virginia
+Viterbo
+Wakayama
+Washington
+Wisconsin
+Wyoming
+Yamagata
+Yamaguchi
+Yamanashi
+Yemen
+Yen Bai
+Yugoslavia
+Yunnan
+Zambia
+Zhejiang

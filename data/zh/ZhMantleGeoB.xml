@@ -13,22 +13,52 @@ along with this software (see the LICENSE.md file). If not, see
 <http://creativecommons.org/publicdomain/zero/1.0/>.
 -->
 <entity-facade-xml type="zh">
+    <moqui.basic.LocalizedMessage original="Macao" locale="zh" localized="澳门特别行政区"/>
+    <moqui.basic.LocalizedMessage original="Macerata" locale="zh" localized="马切拉塔"/>
+    <moqui.basic.LocalizedMessage original="Madeira" locale="zh" localized="马德拉"/>
+    <moqui.basic.LocalizedMessage original="Madhya Pradesh" locale="zh" localized="中央邦"/>
+    <moqui.basic.LocalizedMessage original="Mahārāshtra" locale="zh" localized="马哈拉施特拉邦"/>
+    <moqui.basic.LocalizedMessage original="Maine" locale="zh" localized="缅因州"/>
+    <moqui.basic.LocalizedMessage original="Manipur" locale="zh" localized="曼尼普尔邦"/>
+    <moqui.basic.LocalizedMessage original="Manitoba" locale="zh" localized="马尼托巴省"/>
     <moqui.basic.LocalizedMessage original="Mantova" locale="zh" localized="曼托瓦"/>
+    <moqui.basic.LocalizedMessage original="Maryland" locale="zh" localized="马里兰州"/>
     <moqui.basic.LocalizedMessage original="Massa-Carrara" locale="zh" localized="马萨-卡拉拉"/>
+    <moqui.basic.LocalizedMessage original="Massachusetts" locale="zh" localized="马萨诸塞州"/>
+    <moqui.basic.LocalizedMessage original="Matera" locale="zh" localized="马泰拉"/>
+    <moqui.basic.LocalizedMessage original="Medio Campidano" locale="zh" localized="中坎皮达诺"/>
+    <moqui.basic.LocalizedMessage original="Meghālaya" locale="zh" localized="梅加拉亚邦"/>
     <moqui.basic.LocalizedMessage original="Messina" locale="zh" localized="墨西拿"/>
     <moqui.basic.LocalizedMessage original="Michigan" locale="zh" localized="密歇根州"/>
+    <moqui.basic.LocalizedMessage original="Mie" locale="zh" localized="三重县"/>
     <moqui.basic.LocalizedMessage original="Milano" locale="zh" localized="米兰"/>
+    <moqui.basic.LocalizedMessage original="Minnesota" locale="zh" localized="明尼苏达州"/>
     <moqui.basic.LocalizedMessage original="Mississippi" locale="zh" localized="密西西比州"/>
     <moqui.basic.LocalizedMessage original="Missouri" locale="zh" localized="密苏里州"/>
+    <moqui.basic.LocalizedMessage original="Miyagi" locale="zh" localized="宫城县"/>
+    <moqui.basic.LocalizedMessage original="Miyazaki" locale="zh" localized="宫崎县"/>
+    <moqui.basic.LocalizedMessage original="Mizoram" locale="zh" localized="米佐拉姆邦"/>
     <moqui.basic.LocalizedMessage original="Modena" locale="zh" localized="摩德纳"/>
+    <moqui.basic.LocalizedMessage original="Montana" locale="zh" localized="蒙大拿州"/>
     <moqui.basic.LocalizedMessage original="Monza e Brianza" locale="zh" localized="蒙扎和布里安扎"/>
+    <moqui.basic.LocalizedMessage original="Nagano" locale="zh" localized="长野县"/>
+    <moqui.basic.LocalizedMessage original="Nagasaki" locale="zh" localized="长崎县"/>
+    <moqui.basic.LocalizedMessage original="Nam Dinh" locale="zh" localized="南定省"/>
     <moqui.basic.LocalizedMessage original="Napoli" locale="zh" localized="那不勒斯"/>
+    <moqui.basic.LocalizedMessage original="Nara" locale="zh" localized="奈良县"/>
+    <moqui.basic.LocalizedMessage original="Nebraska" locale="zh" localized="内布拉斯加州"/>
+    <moqui.basic.LocalizedMessage original="Nevada" locale="zh" localized="内华达州"/>
     <moqui.basic.LocalizedMessage original="New Brunswick" locale="zh" localized="新不伦瑞克省"/>
     <moqui.basic.LocalizedMessage original="New Hampshire" locale="zh" localized="新罕布什尔州"/>
     <moqui.basic.LocalizedMessage original="New Jersey" locale="zh" localized="新泽西州"/>
     <moqui.basic.LocalizedMessage original="New Mexico" locale="zh" localized="新墨西哥州"/>
     <moqui.basic.LocalizedMessage original="New York" locale="zh" localized="纽约州"/>
     <moqui.basic.LocalizedMessage original="Newfoundland and Labrador" locale="zh" localized="纽芬兰与拉布拉多省"/>
+    <moqui.basic.LocalizedMessage original="Nghe An" locale="zh" localized="义安省"/>
+    <moqui.basic.LocalizedMessage original="Niigata" locale="zh" localized="新潟县"/>
+    <moqui.basic.LocalizedMessage original="Ningxia" locale="zh" localized="宁夏回族自治区"/>
+    <moqui.basic.LocalizedMessage original="Ninh Binh" locale="zh" localized="宁平省"/>
+    <moqui.basic.LocalizedMessage original="Ninh Thuan" locale="zh" localized="宁顺省"/>
     <moqui.basic.LocalizedMessage original="North Carolina" locale="zh" localized="北卡罗来纳州"/>
     <moqui.basic.LocalizedMessage original="North Chungcheong" locale="zh" localized="忠清北道"/>
     <moqui.basic.LocalizedMessage original="North Dakota" locale="zh" localized="北达科他州"/>
@@ -36,33 +66,117 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="North Jeolla" locale="zh" localized="全罗北道"/>
     <moqui.basic.LocalizedMessage original="Northwest Territories" locale="zh" localized="西北地区"/>
     <moqui.basic.LocalizedMessage original="Nova Scotia" locale="zh" localized="新斯科舍省"/>
+    <moqui.basic.LocalizedMessage original="Novara" locale="zh" localized="诺瓦拉"/>
+    <moqui.basic.LocalizedMessage original="Nunavut" locale="zh" localized="努纳武特地区"/>
+    <moqui.basic.LocalizedMessage original="Nuoro" locale="zh" localized="努奥罗"/>
+    <moqui.basic.LocalizedMessage original="Nāgāland" locale="zh" localized="那加兰邦"/>
+    <moqui.basic.LocalizedMessage original="Odisha" locale="zh" localized="奥迪沙邦"/>
+    <moqui.basic.LocalizedMessage original="Ogliastra" locale="zh" localized="奥利亚斯特拉"/>
+    <moqui.basic.LocalizedMessage original="Ohio" locale="zh" localized="俄亥俄州"/>
+    <moqui.basic.LocalizedMessage original="Oita" locale="zh" localized="大分县"/>
+    <moqui.basic.LocalizedMessage original="Okayama" locale="zh" localized="冈山县"/>
+    <moqui.basic.LocalizedMessage original="Okinawa" locale="zh" localized="冲绳县"/>
+    <moqui.basic.LocalizedMessage original="Oklahoma" locale="zh" localized="俄克拉何马州"/>
+    <moqui.basic.LocalizedMessage original="Olbia-Tempio" locale="zh" localized="奥尔比亚-滕皮奥"/>
+    <moqui.basic.LocalizedMessage original="Ontario" locale="zh" localized="安大略省"/>
     <moqui.basic.LocalizedMessage original="Oregon" locale="zh" localized="俄勒冈州"/>
     <moqui.basic.LocalizedMessage original="Oristano" locale="zh" localized="奥里斯塔诺"/>
+    <moqui.basic.LocalizedMessage original="Osaka" locale="zh" localized="大阪府"/>
     <moqui.basic.LocalizedMessage original="Padova" locale="zh" localized="帕多瓦"/>
+    <moqui.basic.LocalizedMessage original="Palermo" locale="zh" localized="巴勒莫"/>
+    <moqui.basic.LocalizedMessage original="Parma" locale="zh" localized="帕尔马"/>
+    <moqui.basic.LocalizedMessage original="Pavia" locale="zh" localized="帕维亚"/>
     <moqui.basic.LocalizedMessage original="Pennsylvania" locale="zh" localized="宾夕法尼亚州"/>
+    <moqui.basic.LocalizedMessage original="Perugia" locale="zh" localized="佩鲁贾"/>
     <moqui.basic.LocalizedMessage original="Pesaro e Urbino" locale="zh" localized="佩萨罗-乌尔比诺"/>
+    <moqui.basic.LocalizedMessage original="Pescara" locale="zh" localized="佩斯卡拉"/>
+    <moqui.basic.LocalizedMessage original="Phu Tho" locale="zh" localized="富寿省"/>
+    <moqui.basic.LocalizedMessage original="Phu Yen" locale="zh" localized="富安省"/>
     <moqui.basic.LocalizedMessage original="Piacenza" locale="zh" localized="皮亚琴察"/>
+    <moqui.basic.LocalizedMessage original="Pisa" locale="zh" localized="比萨"/>
     <moqui.basic.LocalizedMessage original="Pistoia" locale="zh" localized="皮斯托亚"/>
+    <moqui.basic.LocalizedMessage original="Pordenone" locale="zh" localized="波代诺内"/>
+    <moqui.basic.LocalizedMessage original="Portalegre" locale="zh" localized="波塔莱格雷"/>
     <moqui.basic.LocalizedMessage original="Porto" locale="zh" localized="波尔图"/>
+    <moqui.basic.LocalizedMessage original="Potenza" locale="zh" localized="波坦察"/>
+    <moqui.basic.LocalizedMessage original="Prato" locale="zh" localized="普拉托"/>
     <moqui.basic.LocalizedMessage original="Prince Edward Island" locale="zh" localized="爱德华王子岛省"/>
+    <moqui.basic.LocalizedMessage original="Puducherry" locale="zh" localized="本地治里"/>
     <moqui.basic.LocalizedMessage original="Punjab" locale="zh" localized="旁遮普邦"/>
+    <moqui.basic.LocalizedMessage original="Qinghai" locale="zh" localized="青海省"/>
+    <moqui.basic.LocalizedMessage original="Quang Binh" locale="zh" localized="广平省"/>
+    <moqui.basic.LocalizedMessage original="Quang Nam" locale="zh" localized="广南省"/>
+    <moqui.basic.LocalizedMessage original="Quang Ngai" locale="zh" localized="广义省"/>
+    <moqui.basic.LocalizedMessage original="Quang Ninh" locale="zh" localized="广宁省"/>
+    <moqui.basic.LocalizedMessage original="Quang Tri" locale="zh" localized="广治省"/>
+    <moqui.basic.LocalizedMessage original="Quebec" locale="zh" localized="魁北克省"/>
+    <moqui.basic.LocalizedMessage original="Ragusa" locale="zh" localized="拉古萨"/>
+    <moqui.basic.LocalizedMessage original="Ravenna" locale="zh" localized="拉文纳"/>
     <moqui.basic.LocalizedMessage original="Reggio Calabria" locale="zh" localized="雷焦卡拉布里亚"/>
+    <moqui.basic.LocalizedMessage original="Reggio Emilia" locale="zh" localized="雷焦艾米利亚"/>
+    <moqui.basic.LocalizedMessage original="Rhode Island" locale="zh" localized="罗得岛州"/>
+    <moqui.basic.LocalizedMessage original="Rieti" locale="zh" localized="列蒂"/>
     <moqui.basic.LocalizedMessage original="Rimini" locale="zh" localized="里米尼"/>
+    <moqui.basic.LocalizedMessage original="Roma" locale="zh" localized="罗马"/>
+    <moqui.basic.LocalizedMessage original="Rovigo" locale="zh" localized="罗维戈"/>
     <moqui.basic.LocalizedMessage original="Rājasthān" locale="zh" localized="拉贾斯坦邦"/>
+    <moqui.basic.LocalizedMessage original="Saga" locale="zh" localized="佐贺县"/>
+    <moqui.basic.LocalizedMessage original="Saitama" locale="zh" localized="埼玉县"/>
+    <moqui.basic.LocalizedMessage original="Salerno" locale="zh" localized="萨莱诺"/>
     <moqui.basic.LocalizedMessage original="Santarem" locale="zh" localized="圣塔伦"/>
+    <moqui.basic.LocalizedMessage original="Saskatchewan" locale="zh" localized="萨斯喀彻温省"/>
     <moqui.basic.LocalizedMessage original="Sassari" locale="zh" localized="萨萨里"/>
+    <moqui.basic.LocalizedMessage original="Savona" locale="zh" localized="萨沃纳"/>
+    <moqui.basic.LocalizedMessage original="Sejong" locale="zh" localized="世宗特别自治市"/>
     <moqui.basic.LocalizedMessage original="Seoul" locale="zh" localized="首尔"/>
     <moqui.basic.LocalizedMessage original="Setubal" locale="zh" localized="塞图巴尔"/>
+    <moqui.basic.LocalizedMessage original="Shaanxi" locale="zh" localized="陕西省"/>
+    <moqui.basic.LocalizedMessage original="Shandong" locale="zh" localized="山东省"/>
     <moqui.basic.LocalizedMessage original="Shanghai" locale="zh" localized="上海市"/>
+    <moqui.basic.LocalizedMessage original="Shanxi" locale="zh" localized="山西省"/>
+    <moqui.basic.LocalizedMessage original="Shiga" locale="zh" localized="滋贺县"/>
+    <moqui.basic.LocalizedMessage original="Shikoku" locale="zh" localized="四国地方"/>
+    <moqui.basic.LocalizedMessage original="Shimane" locale="zh" localized="岛根县"/>
+    <moqui.basic.LocalizedMessage original="Shizuoka" locale="zh" localized="静冈县"/>
+    <moqui.basic.LocalizedMessage original="Sichuan" locale="zh" localized="四川省"/>
+    <moqui.basic.LocalizedMessage original="Siena" locale="zh" localized="锡耶纳"/>
+    <moqui.basic.LocalizedMessage original="Sikkim" locale="zh" localized="锡金邦"/>
+    <moqui.basic.LocalizedMessage original="Siracusa" locale="zh" localized="锡拉库萨"/>
+    <moqui.basic.LocalizedMessage original="Soc Trang" locale="zh" localized="朔庄省"/>
+    <moqui.basic.LocalizedMessage original="Son La" locale="zh" localized="山罗省"/>
+    <moqui.basic.LocalizedMessage original="Sondrio" locale="zh" localized="松德里奥"/>
     <moqui.basic.LocalizedMessage original="South Carolina" locale="zh" localized="南卡罗来纳州"/>
     <moqui.basic.LocalizedMessage original="South Chungcheong" locale="zh" localized="忠清南道"/>
     <moqui.basic.LocalizedMessage original="South Dakota" locale="zh" localized="南达科他州"/>
     <moqui.basic.LocalizedMessage original="South Gyeongsang" locale="zh" localized="庆尚南道"/>
     <moqui.basic.LocalizedMessage original="South Jeolla" locale="zh" localized="全罗南道"/>
+    <moqui.basic.LocalizedMessage original="Tamil Nādu" locale="zh" localized="泰米尔纳德邦"/>
     <moqui.basic.LocalizedMessage original="Taranto" locale="zh" localized="塔兰托"/>
+    <moqui.basic.LocalizedMessage original="Tay Ninh" locale="zh" localized="西宁省"/>
+    <moqui.basic.LocalizedMessage original="Telangāna" locale="zh" localized="特伦甘纳邦"/>
+    <moqui.basic.LocalizedMessage original="Tennessee" locale="zh" localized="田纳西州"/>
     <moqui.basic.LocalizedMessage original="Teramo" locale="zh" localized="泰拉莫"/>
+    <moqui.basic.LocalizedMessage original="Terni" locale="zh" localized="特尔尼"/>
+    <moqui.basic.LocalizedMessage original="Texas" locale="zh" localized="得克萨斯州"/>
+    <moqui.basic.LocalizedMessage original="Thai Binh" locale="zh" localized="太平省"/>
+    <moqui.basic.LocalizedMessage original="Thai Nguyen" locale="zh" localized="太原省"/>
+    <moqui.basic.LocalizedMessage original="Thanh Hoa" locale="zh" localized="清化省"/>
+    <moqui.basic.LocalizedMessage original="Thua Thien Hue" locale="zh" localized="承天顺化省"/>
+    <moqui.basic.LocalizedMessage original="Tianjin" locale="zh" localized="天津市"/>
+    <moqui.basic.LocalizedMessage original="Tochigi" locale="zh" localized="栃木县"/>
+    <moqui.basic.LocalizedMessage original="Tohuku" locale="zh" localized="东北地方"/>
+    <moqui.basic.LocalizedMessage original="Tokushima" locale="zh" localized="德岛县"/>
     <moqui.basic.LocalizedMessage original="Tokyo" locale="zh" localized="东京都"/>
     <moqui.basic.LocalizedMessage original="Torino" locale="zh" localized="都灵"/>
+    <moqui.basic.LocalizedMessage original="Tottori" locale="zh" localized="鸟取县"/>
+    <moqui.basic.LocalizedMessage original="Toyama" locale="zh" localized="富山县"/>
+    <moqui.basic.LocalizedMessage original="Tra Vinh" locale="zh" localized="茶荣省"/>
+    <moqui.basic.LocalizedMessage original="Trapani" locale="zh" localized="特拉帕尼"/>
+    <moqui.basic.LocalizedMessage original="Trento" locale="zh" localized="特伦托"/>
+    <moqui.basic.LocalizedMessage original="Treviso" locale="zh" localized="特雷维索"/>
+    <moqui.basic.LocalizedMessage original="Trieste" locale="zh" localized="的里雅斯特"/>
+    <moqui.basic.LocalizedMessage original="Tripura" locale="zh" localized="特里普拉邦"/>
+    <moqui.basic.LocalizedMessage original="Tuyen Quang" locale="zh" localized="宣光省"/>
     <moqui.basic.LocalizedMessage original="U.S. Minor Outlying Islands" locale="zh" localized="美国本土外小岛屿"/>
     <moqui.basic.LocalizedMessage original="US 50" locale="zh" localized="美国50州"/>
     <moqui.basic.LocalizedMessage original="US All" locale="zh" localized="美国全部"/>
@@ -70,12 +184,39 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="US Continental" locale="zh" localized="美国本土"/>
     <moqui.basic.LocalizedMessage original="US Territories" locale="zh" localized="美国领土"/>
     <moqui.basic.LocalizedMessage original="Udine" locale="zh" localized="乌迪内"/>
+    <moqui.basic.LocalizedMessage original="Ulsan" locale="zh" localized="蔚山广域市"/>
+    <moqui.basic.LocalizedMessage original="Utah" locale="zh" localized="犹他州"/>
+    <moqui.basic.LocalizedMessage original="Uttar Pradesh" locale="zh" localized="北方邦"/>
+    <moqui.basic.LocalizedMessage original="Uttarākhand" locale="zh" localized="北阿坎德邦"/>
+    <moqui.basic.LocalizedMessage original="Varese" locale="zh" localized="瓦雷泽"/>
     <moqui.basic.LocalizedMessage original="Venezia" locale="zh" localized="威尼斯"/>
+    <moqui.basic.LocalizedMessage original="Verbano-Cusio-Ossola" locale="zh" localized="韦尔巴诺-库肖-奥索拉"/>
+    <moqui.basic.LocalizedMessage original="Vercelli" locale="zh" localized="韦尔切利"/>
+    <moqui.basic.LocalizedMessage original="Vermont" locale="zh" localized="佛蒙特州"/>
+    <moqui.basic.LocalizedMessage original="Verona" locale="zh" localized="维罗纳"/>
+    <moqui.basic.LocalizedMessage original="Viana do Castelo" locale="zh" localized="维亚纳堡"/>
+    <moqui.basic.LocalizedMessage original="Vibo Valentia" locale="zh" localized="维博瓦伦蒂亚"/>
+    <moqui.basic.LocalizedMessage original="Vicenza" locale="zh" localized="维琴察"/>
+    <moqui.basic.LocalizedMessage original="Vila Real" locale="zh" localized="雷阿尔"/>
+    <moqui.basic.LocalizedMessage original="Vinh Long" locale="zh" localized="永隆省"/>
+    <moqui.basic.LocalizedMessage original="Vinh Phuc" locale="zh" localized="永福省"/>
     <moqui.basic.LocalizedMessage original="Virgin Islands" locale="zh" localized="维尔京群岛"/>
+    <moqui.basic.LocalizedMessage original="Virginia" locale="zh" localized="弗吉尼亚州"/>
     <moqui.basic.LocalizedMessage original="Viseu" locale="zh" localized="维塞乌"/>
+    <moqui.basic.LocalizedMessage original="Viterbo" locale="zh" localized="维泰博"/>
+    <moqui.basic.LocalizedMessage original="Wakayama" locale="zh" localized="和歌山县"/>
+    <moqui.basic.LocalizedMessage original="Washington" locale="zh" localized="华盛顿州"/>
     <moqui.basic.LocalizedMessage original="West Bengal" locale="zh" localized="西孟加拉邦"/>
     <moqui.basic.LocalizedMessage original="West Virginia" locale="zh" localized="西弗吉尼亚州"/>
+    <moqui.basic.LocalizedMessage original="Wisconsin" locale="zh" localized="威斯康星州"/>
+    <moqui.basic.LocalizedMessage original="Wyoming" locale="zh" localized="怀俄明州"/>
     <moqui.basic.LocalizedMessage original="Xinjiang" locale="zh" localized="新疆维吾尔自治区"/>
     <moqui.basic.LocalizedMessage original="Xizang" locale="zh" localized="西藏自治区"/>
+    <moqui.basic.LocalizedMessage original="Yamagata" locale="zh" localized="山形县"/>
+    <moqui.basic.LocalizedMessage original="Yamaguchi" locale="zh" localized="山口县"/>
+    <moqui.basic.LocalizedMessage original="Yamanashi" locale="zh" localized="山梨县"/>
+    <moqui.basic.LocalizedMessage original="Yen Bai" locale="zh" localized="安沛省"/>
     <moqui.basic.LocalizedMessage original="Yukon" locale="zh" localized="育空地区"/>
+    <moqui.basic.LocalizedMessage original="Yunnan" locale="zh" localized="云南省"/>
+    <moqui.basic.LocalizedMessage original="Zhejiang" locale="zh" localized="浙江省"/>
 </entity-facade-xml>
