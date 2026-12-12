@@ -149,7 +149,7 @@ Products, Accounting, Warehouse, Manufacturing, Purchasing, and Customer Service
 | Lead time | Plazo de entrega | 提前期 |
 | Backorder | Pedido pendiente | 缺货订单 |
 
-The single stored words Post (Publicar / 发布), Statement (Sentencia / 语句), and Release (Lanzamiento / 版本) keep those older senses; a work order's status Released is its own key, `Released##Production` (Liberado / 已发放, as in Manufacturing's sentences), so the shared Released of Projects' software releases, Commerce and Marketing keeps Lanzado / 已发布. A longer sentence in these apps uses the table. Payment application is aplicación / 核销. A financial account is Cuenta / 账户. PO, RFQ, ASN, BOM, WIP, MRP, OEE, SKU, RMA, UOM, GL, ATP, and NACHA stay as written when the English is the token. BOM spelled out is Lista de materiales / 物料清单.
+The single stored words Post (Publicar / 发布), Statement (Sentencia / 语句), and Release (Lanzamiento / 版本) keep those older senses; a work order's status Released is its own key, `Released##Production` (Liberado / 已发放, as in Manufacturing's sentences), so the shared Released of Projects' software releases, Commerce and Marketing keeps Lanzado / 已发布. The stored Book (Reservar / 预订) is the verb that books a room or equipment; the HEMP book in Dev AIDE is its own key, `Book##Hemp` (Libro / 书籍). A longer sentence in these apps uses the table. Payment application is aplicación / 核销. A financial account is Cuenta / 账户. PO, RFQ, ASN, BOM, WIP, MRP, OEE, SKU, RMA, UOM, GL, ATP, and NACHA stay as written when the English is the token. BOM spelled out is Lista de materiales / 物料清单.
 
 ## Later BOSS apps and PASS
 

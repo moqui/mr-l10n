@@ -81,6 +81,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Back to the screen tree" locale="zh" localized="返回屏幕树"/>
     <moqui.basic.LocalizedMessage original="Back to the services" locale="zh" localized="返回服务"/>
     <moqui.basic.LocalizedMessage original="Before it" locale="zh" localized="在其前"/>
+    <moqui.basic.LocalizedMessage original="Book##Hemp" locale="zh" localized="书籍"/>
     <moqui.basic.LocalizedMessage original="Box with header and body" locale="zh" localized="带标题和正文的框"/>
     <moqui.basic.LocalizedMessage original="Branches, tags, stashes, merge requests, sessions, review, blame and hunks: open the Workspace in the browser (o)." locale="zh" localized="分支、标签、贮藏、合并请求、会话、复查、追溯和差异块：请在浏览器中打开工作区（o）。"/>
     <moqui.basic.LocalizedMessage original="Button menu" locale="zh" localized="按钮菜单"/>

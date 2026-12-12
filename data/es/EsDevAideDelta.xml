@@ -71,6 +71,7 @@ along with this software (see the LICENSE.md file). If not, see
     <moqui.basic.LocalizedMessage original="Back to the screen tree" locale="es" localized="Volver al árbol de pantallas"/>
     <moqui.basic.LocalizedMessage original="Back to the services" locale="es" localized="Volver a los servicios"/>
     <moqui.basic.LocalizedMessage original="Before it" locale="es" localized="Antes"/>
+    <moqui.basic.LocalizedMessage original="Book##Hemp" locale="es" localized="Libro"/>
     <moqui.basic.LocalizedMessage original="Box with header and body" locale="es" localized="Cuadro con encabezado y cuerpo"/>
     <moqui.basic.LocalizedMessage original="Branches, tags, stashes, merge requests, sessions, review, blame and hunks: open the Workspace in the browser (o)." locale="es" localized="Ramas, etiquetas, stash, solicitudes de fusión, sesiones, revisión, autoría y fragmentos: abra el espacio de trabajo en el navegador (o)."/>
     <moqui.basic.LocalizedMessage original="Button menu" locale="es" localized="Menú de botones"/>
