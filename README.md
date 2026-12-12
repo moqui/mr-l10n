@@ -74,8 +74,10 @@ large:
 
 The wording rules and glossaries for each language are in [docs/Voice.md](docs/Voice.md). In short: a row is stored
 only when the text differs from the English original (the omitted originals are listed in `data/<lang>/unchanged-*.txt`,
-which the loader ignores); placeholders (`${...}`, `{0}`, `{n,choice,...}`) and number patterns are copied unchanged;
-and the localized value is at most 255 characters (`LocalizedMessage.original` holds at most 255 too). Longer texts
+which the loader ignores). A place name spelled the same in English and Spanish is listed in `data/zh/place-names.txt`,
+which the loader also ignores, and has its own `zh` row. Placeholders (`${...}`, `{0}`, `{n,choice,...}`) and number
+patterns are copied unchanged, and the localized value is at most 255 characters (`LocalizedMessage.original` holds at
+most 255 too). Longer texts
 stay in English; they are listed in [docs/Strings-Left-In-English.md](docs/Strings-Left-In-English.md).
 
 ## License and Contributing
